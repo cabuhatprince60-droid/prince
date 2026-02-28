@@ -1,0 +1,10 @@
+C:\Users\cabuhat.417409\source\repos\StudentGradeApplicationss\obj\Debug\StudentGradeApplicationss.csproj.AssemblyReference.cache
+C:\Users\cabuhat.417409\source\repos\StudentGradeApplicationss\obj\Debug\StudentGradeApplicationss.Form1.resources
+C:\Users\cabuhat.417409\source\repos\StudentGradeApplicationss\obj\Debug\StudentGradeApplicationss.Properties.Resources.resources
+C:\Users\cabuhat.417409\source\repos\StudentGradeApplicationss\obj\Debug\StudentGradeApplicationss.csproj.GenerateResource.cache
+C:\Users\cabuhat.417409\source\repos\StudentGradeApplicationss\obj\Debug\StudentGradeApplicationss.csproj.CoreCompileInputs.cache
+C:\Users\cabuhat.417409\source\repos\StudentGradeApplicationss\bin\Debug\StudentGradeApplicationss.exe.config
+C:\Users\cabuhat.417409\source\repos\StudentGradeApplicationss\bin\Debug\StudentGradeApplicationss.exe
+C:\Users\cabuhat.417409\source\repos\StudentGradeApplicationss\bin\Debug\StudentGradeApplicationss.pdb
+C:\Users\cabuhat.417409\source\repos\StudentGradeApplicationss\obj\Debug\StudentGradeApplicationss.exe
+C:\Users\cabuhat.417409\source\repos\StudentGradeApplicationss\obj\Debug\StudentGradeApplicationss.pdb
